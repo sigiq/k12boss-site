@@ -18,7 +18,7 @@ TITLE = "K12 BOSS · A podcast about K-12 students building with AI"
 DESCRIPTION = (
     "The ceiling is gone. K12 BOSS is a podcast for educators about the biggest "
     "opportunity for student success right now: building real software with AI. "
-    "Hosted by Dr. Kartik Mangalam and Dr. Matt Callison. Episode 1 drops November 15, 2026."
+    "Hosted by Dr. Kartik Mangalam and Dr. Matt Callison. Episode 1 drops in January 2027."
 )
 
 HEAD = f"""<!doctype html>

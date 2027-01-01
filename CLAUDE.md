@@ -1,7 +1,7 @@
 # K12 BOSS website
 
 Landing page for the K12 BOSS podcast at https://k12boss.com. Hosts: Dr. Kartik Mangalam and Dr. Matt Callison.
-K12 BOSS = Biggest Opportunity for Student Success. Episode 1 launches November 15, 2026.
+K12 BOSS = Biggest Opportunity for Student Success. Episode 1 launches in January 2027.
 
 ## How changes go live
 - Edit `src/page.html` (copy, styles and script are all in this one file).
