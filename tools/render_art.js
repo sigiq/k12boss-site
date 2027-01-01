@@ -57,7 +57,7 @@ h1 { margin-top: auto; font-family: BS; font-weight: 900; font-size: 138px; line
   <div class="l">
     <img src="${svgData('logo.svg')}">
     <h1>The ceiling<br>is gone.</h1>
-    <p class="when">New podcast · Episode 1 · Nov 15, 2026</p>
+    <p class="when">New podcast · Episode 1 · January 2027</p>
   </div>
   <div class="r">
     <p>K12 BOSS stands for</p>

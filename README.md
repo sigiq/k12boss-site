@@ -1,6 +1,6 @@
 # K12 BOSS landing page
 
-Static site for k12boss.com. Launch: November 15, 2026.
+Static site for k12boss.com. Launch: January 2027.
 
 - `src/page.html`: the page (copy, styles, script)
 - `assets/`: logos, icons, share image, podcast cover art (`cover-3000.png`, `cover-1400.png`)
